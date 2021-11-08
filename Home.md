@@ -3,6 +3,12 @@ Welcome to the Software-Documentation-Test wiki!
 
 Here you will test all you need to know to create great software documentation.
 
+## Table of Content
+1. [The Table](https://github.com/Diodau/Software-Documentation-Test/wiki/Home/_edit#here-is-a-table-just-to-because-we-can-make-it)
+1. [The Steps](https://github.com/Diodau/Software-Documentation-Test/wiki/Home/_edit#here-are-the-main-steps-to-follow)
+1. [The Picture](https://github.com/Diodau/Software-Documentation-Test/wiki/Home/_edit#anything-else)
+1. [The End](https://github.com/Diodau/Software-Documentation-Test/wiki/Home/_edit#what-more-can-we-do)
+
 ## Here is a table just to because we can make it
 | First Item | col2 | col3 | item 4 |
 --- | --- | --- | --- |
@@ -21,8 +27,8 @@ Here you will test all you need to know to create great software documentation.
 Maybe we could insert a picture, let's see
 
 ![](https://miro.medium.com/max/1400/1*kDwydRXZa_GQheB8r49ETA.png)
-![](https://www.freepik.com/free-photo/laptop-with-different-applications-installed_902746.htm#page=1&query=software%20documentation&position=1&from_view=search)
 
 It's big but it works.
 
 ## What more can we do?
+Nothing for now. _More_ to follow.
